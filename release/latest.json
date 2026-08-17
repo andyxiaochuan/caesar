@@ -1,18 +1,19 @@
 {
   "schema": 1,
-  "version": "0.1.1",
+  "version": "0.1.2",
   "releasedAt": "2026-08-17",
-  "downloadPageUrl": "https://github.com/andyxiaochuan/caesar/releases/tag/v0.1.1",
+  "downloadPageUrl": "https://github.com/andyxiaochuan/caesar/releases/tag/v0.1.2",
   "notes": [
-    "验证更新提示：旧版会看到有新版本"
+    "点更新会下载安装包（能看到进度），下完自动替换当前版本",
+    "第一次打开会在桌面和开始菜单放快捷方式"
   ],
   "assets": [
     {
       "platform": "win32",
       "arch": "x64",
-      "url": "https://github.com/andyxiaochuan/caesar/releases/download/v0.1.1/Caesar-win32-x64-0.1.1.zip",
-      "sha256": "4ff7abe0eedbb70ccb14e7fe0b7d4995baf6812c0bd47ce5ff09d05c87c7909a",
-      "sizeBytes": 205339538,
+      "url": "https://github.com/andyxiaochuan/caesar/releases/download/v0.1.2/Caesar-win32-x64-0.1.2.zip",
+      "sha256": "d3bb95b8294a969fcd1aa12960b6060c011bd805b3163f61e4fce8437093fb67",
+      "sizeBytes": 205378382,
       "requiresFullPackage": true
     }
   ]
