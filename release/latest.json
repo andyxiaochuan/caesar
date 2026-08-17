@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "version": "0.1.0",
+  "releasedAt": "2026-08-17",
+  "minSupportedVersion": "0.1.0",
+  "downloadPageUrl": "https://github.com/andyxiaochuan/caesar/releases/tag/v0.1.0",
+  "notes": [
+    "首次设置必须填写并验证模型 Key",
+    "设置里去掉重复的麦克风调试台",
+    "助手会检查更新，有新版本时提示去发布页下载"
+  ],
+  "assets": [
+    {
+      "platform": "win32",
+      "arch": "x64",
+      "url": "https://github.com/andyxiaochuan/caesar/releases/download/v0.1.0/Caesar-win32-x64-0.1.0.zip",
+      "sha256": "b2f47336ea42e6b43d02967d2e186c3ae855e9e6372781e2d846132516ce7f7f",
+      "sizeBytes": 205339514,
+      "requiresFullPackage": true
+    }
+  ]
+}
