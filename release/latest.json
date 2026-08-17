@@ -1,20 +1,21 @@
 {
   "schema": 1,
-  "version": "0.1.3",
+  "version": "0.1.4",
   "releasedAt": "2026-08-17",
-  "downloadPageUrl": "https://github.com/andyxiaochuan/caesar/releases/tag/v0.1.3",
+  "downloadPageUrl": "https://github.com/andyxiaochuan/caesar/releases/tag/v0.1.4",
   "notes": [
-    "更新更稳：失败不再露出本机路径，安装包下好了再点不会重下，装完会关掉旧进程并自动打开新版本",
-    "同一台电脑只跑一份：打开新解压的目录会顶掉旧目录里还在跑的 Caesar，桌面快捷方式改到当前这份",
-    "设置、密钥和记忆在用户目录和 data/ 里，更新整包 zip 不会清掉"
+    "小屏幕上助手和设置并排贴齐，不会叠在一起或跑出屏幕",
+    "服务商改成下拉加一个 Key，引导和设置同一套",
+    "麦克风会躲开立体声混音，尽量用真正的麦克风",
+    "设置项标题和开关对齐在同一行"
   ],
   "assets": [
     {
       "platform": "win32",
       "arch": "x64",
-      "url": "https://github.com/andyxiaochuan/caesar/releases/download/v0.1.3/Caesar-win32-x64-0.1.3.zip",
-      "sha256": "b9935c460dc9a3824a1ebaffcc376ae8eb3ef9a56785755a8e542845474f15bd",
-      "sizeBytes": 205372926,
+      "url": "https://github.com/andyxiaochuan/caesar/releases/download/v0.1.4/Caesar-win32-x64-0.1.4.zip",
+      "sha256": "ca1de41a26be2efc399f86c51ba58773dba16e61e3b25da9563a9476047ce90a",
+      "sizeBytes": 205368728,
       "requiresFullPackage": true
     }
   ]
