@@ -4,15 +4,15 @@
 
 ## 下载
 
-最新版本：**0.1.0**
+最新版本：**0.1.1**
 
-- [Windows 便携版 zip（x64）](https://github.com/andyxiaochuan/caesar/releases/tag/v0.1.0)
+- [Windows 便携版 zip（x64）](https://github.com/andyxiaochuan/caesar/releases/tag/v0.1.1)
 
-解压后双击 `Caesar.exe`。不要跟旧版解压目录混在一起。
+解压后双击 `Caesar.exe`。不要跟旧版解压目录混在一起。发布页入口：https://github.com/andyxiaochuan/caesar/releases/latest
 
 ## 更新
 
-打开 Caesar 后，助手会自己检查有没有新版本。有的话窗口顶部会提示，点进去就是这个发布页。
+打开 Caesar 后，助手会自己检查有没有新版本。有的话窗口顶部会提示，点进去就是发布页。
 
 也可以直接看 [Releases](https://github.com/andyxiaochuan/caesar/releases)。
 
