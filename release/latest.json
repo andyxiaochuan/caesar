@@ -1,21 +1,20 @@
 {
   "schema": 1,
-  "version": "0.1.4",
+  "version": "0.1.5",
   "releasedAt": "2026-08-17",
-  "downloadPageUrl": "https://github.com/andyxiaochuan/caesar/releases/tag/v0.1.4",
+  "downloadPageUrl": "https://github.com/andyxiaochuan/caesar/releases/tag/v0.1.5",
   "notes": [
+    "修好自动更新：点更新后会真正换成新版本并重新打开，不会退出后还停在旧版",
     "小屏幕上助手和设置并排贴齐，不会叠在一起或跑出屏幕",
-    "服务商改成下拉加一个 Key，引导和设置同一套",
-    "麦克风会躲开立体声混音，尽量用真正的麦克风",
-    "设置项标题和开关对齐在同一行"
+    "服务商改成下拉加一个 Key；麦克风会躲开立体声混音"
   ],
   "assets": [
     {
       "platform": "win32",
       "arch": "x64",
-      "url": "https://github.com/andyxiaochuan/caesar/releases/download/v0.1.4/Caesar-win32-x64-0.1.4.zip",
-      "sha256": "ca1de41a26be2efc399f86c51ba58773dba16e61e3b25da9563a9476047ce90a",
-      "sizeBytes": 205368728,
+      "url": "https://github.com/andyxiaochuan/caesar/releases/download/v0.1.5/Caesar-win32-x64-0.1.5.zip",
+      "sha256": "2747e59e8ec3dff51ccee14a8ab2707257fc2f810846e8844bf91c72f9184633",
+      "sizeBytes": 205306543,
       "requiresFullPackage": true
     }
   ]
